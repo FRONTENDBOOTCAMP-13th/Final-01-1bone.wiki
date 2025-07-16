@@ -39,5 +39,26 @@
 ## 📸 프로젝트 이미지
 
 <br />
+
 ## 🛠️ 설치 및 실행 방법
+
+```bash
+# 프로젝트 클론
+https://github.com/FRONTENDBOOTCAMP-13th/Final-01-1bone.git
+```
+
+```bash
+# 프로젝트 폴더로 이동
+cd your-repo
+```
+
+```bash
+# 패키지 설치
+npm install
+```
+
+```bash
+# 개발 서버 실행
+npm run dev
+```
 
