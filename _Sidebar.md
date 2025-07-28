@@ -2,21 +2,6 @@
 - [notion](https://www.notion.so/1-1bone-22973873401a80bc9ec6ebf7f244a15f)
 - [Figma](https://www.figma.com/design/RSn0eCwtqCi1Zb7BUC4WG6/Hobbism?node-id=301-1203&t=obQ0rTDEdstvAGQw-1)
 
-<br/>
-
-# 📜 데일리 스크럼
-### 7월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-| -- | -- | -- | -- | -- | -- | -- |
-| | 7 | 8 | 9 | 10 | 11 | 12 |
-| 13 | 14 | 15 | [16](https://github.com/FRONTENDBOOTCAMP-13th/Final-01-1bone/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#2025-07-16) | 17 | 18 | 19 |
-| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
-| 27 | 28 | 29 | 30 | 31 |
-### 8월
-| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
-| -- | -- | -- | -- | -- | -- | -- |
-| | | | | | 1 | 2|
-| 3 | 4| 5| 6| 7| 8|
 
 <br/>
 
