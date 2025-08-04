@@ -3,6 +3,8 @@
 
 **[배포 주소]()**
 
+<img width="1036" height="532" alt="Frame 4" src="https://github.com/user-attachments/assets/ff86e93d-d275-4a05-8ceb-3769ccab62c2" />
+
 
 
 
