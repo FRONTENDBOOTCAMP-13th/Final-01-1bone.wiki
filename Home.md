@@ -49,5 +49,9 @@
 
 ## 🐟 MVP 유저 플로우차트
 
+<img width="700" height="auto" alt="플로우차트(간략화 버전)" src="https://github.com/user-attachments/assets/26d6bcf4-4b30-42f5-a435-ce6a91c40301" />
+
+
+
 <br />
 
