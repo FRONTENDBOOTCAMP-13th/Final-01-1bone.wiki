@@ -3,7 +3,6 @@
 
 **[배포 주소]()**
 
-<img width="749" height="346" alt="banner00" src="https://github.com/user-attachments/assets/426a0323-c104-423d-af1b-037bbd7198ee" />
 
 
 
