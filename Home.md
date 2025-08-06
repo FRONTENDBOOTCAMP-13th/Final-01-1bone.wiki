@@ -45,12 +45,38 @@
 
 ## 📸 프로젝트 이미지
 
+### 스플래시
+### 로그인/회원가입
+### 캐릭터
+- 취미 설정
+- 아이템 구매
+- 배치
+### 커뮤니티
+- 메인
+- 상세
+### 라이브
+- 메인
+- 일정 확인
+### 쇼핑
+- 메인
+- 상세
+- 장바구니
+- 결제
+- 주문내역
+### 마이
+- 설정
+- 프로필 수정
+- 팔로잉/팔로워
+- 내 피드/쇼핑 내역
+- 북마크 게시글
+
+
+
 <br />
 
 ## 🐟 MVP 유저 플로우차트
 
-<img width="700" height="auto" alt="플로우차트(간략화 버전)" src="https://github.com/user-attachments/assets/26d6bcf4-4b30-42f5-a435-ce6a91c40301" />
-
+<img width="700" height="auto" alt="플로우차트(간략화 버전)" src="https://github.com/user-attachments/assets/328963b5-7975-4683-aac5-8cdfaa89ab39" />
 
 
 <br />
