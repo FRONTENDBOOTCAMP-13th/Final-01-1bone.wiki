@@ -51,6 +51,7 @@
 
 ### 스플래시
 > 스플래시 애니메이션 종료 후 로그인 페이지로 이동
+
 ![스플래시](https://github.com/user-attachments/assets/dc9a0148-8488-447f-93ae-b2b84fca7ae9)
 
 <hr />
