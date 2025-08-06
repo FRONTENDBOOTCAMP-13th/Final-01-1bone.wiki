@@ -55,8 +55,13 @@
 - 메인
 - 상세
 ### 라이브
-- 메인
-- 일정 확인
+- 일정 확인 / 댓글 달기 / 상품 상세 넘어가기
+
+![Adobe Express - 라이브](https://github.com/user-attachments/assets/513df160-fc9e-4d86-939f-611424726ab1)
+
+
+
+
 ### 쇼핑
 - 메인
 - 상세
