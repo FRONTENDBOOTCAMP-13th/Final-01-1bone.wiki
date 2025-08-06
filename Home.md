@@ -50,18 +50,28 @@
 
 
 ### 스플래시
-
+> 스플래시 애니메이션 종료 후 로그인 페이지로 이동
 ![스플래시](https://github.com/user-attachments/assets/dc9a0148-8488-447f-93ae-b2b84fca7ae9)
 
+<hr />
+
 ### 로그인/회원가입
+> 소셜 로그인 제공 | 로그아웃 이전까지 토큰 유지 | 최근 로그인 정보 제공
+
+![로그인회원가입](https://github.com/user-attachments/assets/3e775949-f824-48c4-b636-5f6a302b8779)
+
+
 
 <hr />
 
 
 ### 캐릭터
-- 취미 설정
-- 아이템 구매
-- 배치
+- **취미 선택/ 아이템 구매/ 배치**
+> 커뮤니티 작성/ 상품 구매 금액에 따라 포인트 지급 | 포인트 별 레벨 제도
+
+![캐릭터](https://github.com/user-attachments/assets/3080a2f3-0858-4617-897d-fe78047ea621)
+
+
 
 <hr />
 
