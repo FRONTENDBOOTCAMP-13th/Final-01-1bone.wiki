@@ -63,10 +63,6 @@
 
 ![Adobe Express - 라이브](https://github.com/user-attachments/assets/513df160-fc9e-4d86-939f-611424726ab1)
 
-02. 영상 첨부(하나하나 클릭해야 된다는 단점...)
-
-https://github.com/user-attachments/assets/3bececce-be7e-4078-8c6d-cd23b2bece0d
-
 03. 하나로 쭉 영상...
 
 https://github.com/user-attachments/assets/2aa6c03a-c550-4972-9f42-a43ef85d2459
