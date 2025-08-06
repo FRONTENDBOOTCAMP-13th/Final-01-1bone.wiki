@@ -57,7 +57,23 @@
 ### 라이브
 - 일정 확인 / 댓글 달기 / 상품 상세 넘어가기
 
+(움짤의 경우 시간이 길어지면 첨부가 안 되는데, 여러 개로 쪼개면 너무 길어질 것 같아서 한 화면에 욱여넣었습니다,,)
+
+01. 움짤 첨부(화질이..)
+
 ![Adobe Express - 라이브](https://github.com/user-attachments/assets/513df160-fc9e-4d86-939f-611424726ab1)
+
+02. 영상 첨부(하나하나 클릭해야 된다는 단점...)
+
+https://github.com/user-attachments/assets/3bececce-be7e-4078-8c6d-cd23b2bece0d
+
+03. 하나로 쭉 영상...
+
+https://github.com/user-attachments/assets/2aa6c03a-c550-4972-9f42-a43ef85d2459
+
+
+
+
 
 
 
