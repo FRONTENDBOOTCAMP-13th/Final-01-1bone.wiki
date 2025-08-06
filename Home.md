@@ -77,15 +77,19 @@
 <hr />
 
 ### 커뮤니티
-- 목록 조회/ 상세 조회 댓글 작성, 삭제/ 카카오 공유
+- **목록 조회/ 상세 조회 댓글 작성, 삭제/ 카카오 공유**
  
 ![커뮤니티1](https://github.com/user-attachments/assets/7fa34f30-465f-48bf-8b24-bf4db6edfea4)
 
-- 게시글 작성
+<br />
+
+- **게시글 작성**
 
 ![커뮤니티2글작성](https://github.com/user-attachments/assets/dcc91ab4-8681-452d-9d12-064096c891e1)
 
-- 게시글 수정/ 삭제
+<br />
+
+- **게시글 수정/ 삭제**
 
 ![커뮤니티수정삭제](https://github.com/user-attachments/assets/d13d425c-a62a-43fe-8688-63c9da3754ff)
 
@@ -94,7 +98,7 @@
 <hr />
 
 ### 라이브
-- 일정 확인 / 댓글 달기 / 상품 상세 넘어가기
+- **일정 확인 / 댓글 달기 / 상품 상세 넘어가기**
 
 ![라이브](https://github.com/user-attachments/assets/cdf68b2a-7c08-473e-9181-26f03de7d221)
 
@@ -116,15 +120,19 @@
 
 ### 마이
 
-- 내 피드/ 쇼핑 내역/ 프로필 수정
+- **내 피드/ 쇼핑 내역/ 프로필 수정**
 
 ![마이1](https://github.com/user-attachments/assets/88e7e8ab-41b2-4c0c-8a69-3fa7050ba100)
 
-- 팔로잉, 팔로워 확인/ 북마크 피드 목록/ 배송지 변경
+<br />
+
+- **팔로잉, 팔로워 확인/ 북마크 피드 목록/ 배송지 변경**
 
 ![마이2](https://github.com/user-attachments/assets/77a90d75-4b5b-4bf5-8046-6d1034c5a84d)
 
-- 로그아웃 / 공지사항, 서비스 이용약관 등 확인
+<br />
+
++) 로그아웃 / 공지사항, 서비스 이용약관 등 확인
 
 
 <hr />
