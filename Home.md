@@ -1,7 +1,7 @@
 # HOBBISM
 | 취미에 진심인 사람들을 위한 놀이터, **취미 쇼핑 & 커뮤니티 서비스**
 
-**[배포 주소]()**
+**[배포 주소](https://hobbism.vercel.app/)**
 
 <img width="1036" height="auto" alt="Frame 4" src="https://github.com/user-attachments/assets/ff86e93d-d275-4a05-8ceb-3769ccab62c2" />
 
