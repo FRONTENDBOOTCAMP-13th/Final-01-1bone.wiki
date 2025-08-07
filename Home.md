@@ -120,7 +120,7 @@
 
 ![상품상세장바구니담기삭제선택결제넘기기](https://github.com/user-attachments/assets/209ef380-2a30-487f-aa8e-e7c4e030183e)
 
--** 결제 배송지 변경 / 주문 / 결제 상세 페이지**
+- **결제 배송지 변경 / 주문 / 결제 상세 페이지**
 > 주문 상품 장바구니에서 삭제
 
 ![결제배송지변경주문결제상세](https://github.com/user-attachments/assets/426de0f9-93a5-4f91-847e-ee206e236065)
